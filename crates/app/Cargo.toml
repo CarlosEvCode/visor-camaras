@@ -1,0 +1,16 @@
+[package]
+name = "visor-camaras"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[features]
+# Maneja la ventana desde un guion, para probarla.
+driver = ["gpui-kit/driver"]
+
+[dependencies]
+anyhow = "1"
+async-channel = "2.5.0"
+camaras-core = { path = "../camaras-core" }
+gpui-kit = "=1.1.0"
+image = { version = "0.25.10", default-features = false, features = ["jpeg"] }
